@@ -1,0 +1,122 @@
+{
+  "report_id": "20260620_153005",
+  "generated_at": "2026-06-20T15:30:05.600056",
+  "total_execution_seconds": 1.011,
+  "steps": {
+    "generate_data": 0.457,
+    "validate_raw": 0.013,
+    "preprocess": 0.174,
+    "build_gold": 0.044,
+    "save_outputs": 0.319,
+    "build_report": 0
+  },
+  "raw_data": {
+    "n_rows": 14400,
+    "n_patients": 50,
+    "validation": {
+      "total_rows": 14400,
+      "total_patients": 50,
+      "missing_values": {
+        "patient_id": 0,
+        "timestamp": 0,
+        "night_id": 0,
+        "spo2": 31,
+        "pulse": 26,
+        "movement": 0,
+        "position": 0,
+        "respiratory_rate": 0,
+        "snoring": 0,
+        "apnea_event": 0
+      },
+      "missing_total": 57,
+      "duplicate_rows": 0,
+      "outliers_spo2": 155,
+      "outliers_pulse": 27
+    },
+    "descriptive_stats": {
+      "spo2": {
+        "mean": 96.50161271776888,
+        "std": 2.0423931705751084,
+        "min": 50.0,
+        "max": 150.0,
+        "median": 96.50191366679846,
+        "missing": 31
+      },
+      "pulse": {
+        "mean": 65.068649787958,
+        "std": 8.439740977640826,
+        "min": 20.0,
+        "max": 200.0,
+        "median": 65.0177066232587,
+        "missing": 26
+      },
+      "movement": {
+        "mean": 0.30200013993590735,
+        "std": 0.3024884545136454,
+        "min": 5.873917112122346e-07,
+        "max": 2.9155015335026433,
+        "median": 0.21205606144996653,
+        "missing": 0
+      },
+      "respiratory_rate": {
+        "mean": 15.991100866592923,
+        "std": 2.000155453912988,
+        "min": 8.90237060872112,
+        "max": 24.061761606188057,
+        "median": 15.991386324910511,
+        "missing": 0
+      },
+      "n_rows": 14400,
+      "n_patients": 50
+    }
+  },
+  "processed_data": {
+    "n_rows": 14400,
+    "n_patients": 50,
+    "descriptive_stats": {
+      "spo2": {
+        "mean": 96.48754587296997,
+        "std": 1.5900948391533472,
+        "min": 70.0,
+        "max": 100.0,
+        "median": 96.5019741875163,
+        "missing": 0
+      },
+      "pulse": {
+        "mean": 65.05106246700083,
+        "std": 8.076015033755267,
+        "min": 40.0,
+        "max": 120.0,
+        "median": 65.01508682977587,
+        "missing": 0
+      },
+      "movement": {
+        "mean": 0.30200013993590735,
+        "std": 0.3024884545136454,
+        "min": 5.873917112122346e-07,
+        "max": 2.9155015335026433,
+        "median": 0.21205606144996653,
+        "missing": 0
+      },
+      "respiratory_rate": {
+        "mean": 15.991100866592923,
+        "std": 2.000155453912988,
+        "min": 8.90237060872112,
+        "max": 24.061761606188057,
+        "median": 15.991386324910511,
+        "missing": 0
+      },
+      "n_rows": 14400,
+      "n_patients": 50
+    }
+  },
+  "data_quality": {
+    "missing_values_removed": 57,
+    "duplicate_rows_removed": 0,
+    "outliers_spo2_detected": 155,
+    "outliers_pulse_detected": 27,
+    "rows_changed": 0,
+    "spo2_mean_delta": -0.0141,
+    "pulse_mean_delta": -0.0176
+  }
+}
