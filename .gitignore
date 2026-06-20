@@ -1,0 +1,14 @@
+# Ignore generated and local data
+/data/data/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
