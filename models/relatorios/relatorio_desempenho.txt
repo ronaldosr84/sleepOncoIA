@@ -1,0 +1,20 @@
+RELATÓRIO DE DESEMPENHO - TREINAMENTO DE MODELOS
+============================================================
+
+CNN-LSTM (Validação Cruzada)
+  Accuracy: 0.1530 ± 0.0010
+  F1 Macro: 0.0668 ± 0.0273
+  Kappa: 0.0074 ± 0.0148
+
+XGBoost (Validação Cruzada)
+  Accuracy: 1.0000 ± 0.0000
+  F1 Macro: 1.0000 ± 0.0000
+  Kappa: 1.0000 ± 0.0000
+
+CNN-LSTM (Final)
+  Accuracy: 1.0000
+  F1 Macro: 1.0000
+
+XGBoost (Final)
+  Accuracy: 1.0000
+  F1 Macro: 1.0000

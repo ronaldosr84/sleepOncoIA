@@ -1,0 +1,76 @@
+2026-06-20 20:31:02,524 - INFO - [INICIADO] Carregamento de Dados
+2026-06-20 20:31:02,525 - WARNING - Arquivo week1_processed_data.csv não encontrado. Gerando dados sintéticos.
+2026-06-20 20:31:02,652 - INFO - Dados sintéticos gerados: (5000, 21)
+2026-06-20 20:31:02,653 - INFO - Preparando features para CNN-LSTM...
+2026-06-20 20:31:02,663 - INFO - CNN-LSTM - X shape: (4970, 30, 20), y shape: (4970,)
+2026-06-20 20:31:02,664 - INFO - Preparando features agregadas para XGBoost...
+2026-06-20 20:31:17,757 - INFO - XGBoost - X shape: (4970, 100), y shape: (4970,)
+2026-06-20 20:31:17,766 - INFO - [CONCLUÍDO] Carregamento de Dados - Tempo: 15.24s
+2026-06-20 20:31:17,769 - INFO - [INICIADO] Treinamento CNN-LSTM
+2026-06-20 20:31:17,770 - INFO - Dispositivo CNN-LSTM: cpu
+2026-06-20 20:31:17,781 - INFO - --- CNN-LSTM Fold 1/5 ---
+2026-06-20 20:31:20,815 - INFO - Epoch 1/20 - train_loss: 3846620.0950, val_loss: 4129412.8561
+2026-06-20 20:31:24,468 - INFO - Epoch 5/20 - train_loss: 3761326.8110, val_loss: 4026152.9839
+2026-06-20 20:31:29,221 - INFO - Epoch 10/20 - train_loss: 3624852.9390, val_loss: 3905128.6866
+2026-06-20 20:31:33,982 - INFO - Epoch 15/20 - train_loss: 3530365.8560, val_loss: 3788996.9621
+2026-06-20 20:31:38,693 - INFO - Epoch 20/20 - train_loss: 3413698.0030, val_loss: 3676843.9515
+2026-06-20 20:31:38,701 - INFO - Fold 1 - RMSE: 1794.2146, MAE: 1345.0621, R2: -1.2165
+2026-06-20 20:31:38,701 - INFO - --- CNN-LSTM Fold 2/5 ---
+2026-06-20 20:31:39,643 - INFO - Epoch 1/20 - train_loss: 3849623.6290, val_loss: 4039832.3022
+2026-06-20 20:31:43,304 - INFO - Epoch 5/20 - train_loss: 3760869.0910, val_loss: 3936651.7058
+2026-06-20 20:31:47,966 - INFO - Epoch 10/20 - train_loss: 3616594.3923, val_loss: 3816127.4066
+2026-06-20 20:31:52,618 - INFO - Epoch 15/20 - train_loss: 3517660.8210, val_loss: 3700545.0473
+2026-06-20 20:31:57,425 - INFO - Epoch 20/20 - train_loss: 3424263.3410, val_loss: 3589049.3585
+2026-06-20 20:31:57,427 - INFO - Fold 2 - RMSE: 1788.1915, MAE: 1342.8621, R2: -1.2368
+2026-06-20 20:31:57,427 - INFO - --- CNN-LSTM Fold 3/5 ---
+2026-06-20 20:31:58,325 - INFO - Epoch 1/20 - train_loss: 3784196.3120, val_loss: 4415369.2878
+2026-06-20 20:32:01,935 - INFO - Epoch 5/20 - train_loss: 3658325.9940, val_loss: 4306322.6526
+2026-06-20 20:32:06,564 - INFO - Epoch 10/20 - train_loss: 3542716.1950, val_loss: 4178413.4879
+2026-06-20 20:32:11,191 - INFO - Epoch 15/20 - train_loss: 3440688.6600, val_loss: 4055556.1792
+2026-06-20 20:32:15,844 - INFO - Epoch 20/20 - train_loss: 3319107.0560, val_loss: 3936837.4128
+2026-06-20 20:32:15,846 - INFO - Fold 3 - RMSE: 1878.6904, MAE: 1432.3733, R2: -1.3417
+2026-06-20 20:32:15,847 - INFO - --- CNN-LSTM Fold 4/5 ---
+2026-06-20 20:32:16,757 - INFO - Epoch 1/20 - train_loss: 3787267.5280, val_loss: 4305223.1402
+2026-06-20 20:32:20,433 - INFO - Epoch 5/20 - train_loss: 3678010.3980, val_loss: 4198949.4284
+2026-06-20 20:32:25,122 - INFO - Epoch 10/20 - train_loss: 3572485.8830, val_loss: 4073678.6032
+2026-06-20 20:32:29,831 - INFO - Epoch 15/20 - train_loss: 3456096.4380, val_loss: 3953344.6003
+2026-06-20 20:32:34,524 - INFO - Epoch 20/20 - train_loss: 3335561.7600, val_loss: 3837157.3397
+2026-06-20 20:32:34,526 - INFO - Fold 4 - RMSE: 1861.0506, MAE: 1408.6119, R2: -1.2767
+2026-06-20 20:32:34,527 - INFO - --- CNN-LSTM Fold 5/5 ---
+2026-06-20 20:32:35,435 - INFO - Epoch 1/20 - train_loss: 3804393.2830, val_loss: 4252621.9964
+2026-06-20 20:32:39,106 - INFO - Epoch 5/20 - train_loss: 3696723.4980, val_loss: 4145531.0364
+2026-06-20 20:32:43,781 - INFO - Epoch 10/20 - train_loss: 3584518.7950, val_loss: 4019473.2388
+2026-06-20 20:32:48,493 - INFO - Epoch 15/20 - train_loss: 3459302.1070, val_loss: 3898324.0238
+2026-06-20 20:32:53,377 - INFO - Epoch 20/20 - train_loss: 3354632.3720, val_loss: 3781491.1921
+2026-06-20 20:32:53,379 - INFO - Fold 5 - RMSE: 1842.7577, MAE: 1414.3751, R2: -1.3752
+2026-06-20 20:32:53,398 - INFO - Melhor modelo CNN-LSTM salvo (fold 2).
+2026-06-20 20:32:53,399 - INFO - [CONCLUÍDO] Treinamento CNN-LSTM - Tempo: 95.63s
+2026-06-20 20:32:53,399 - INFO - [INICIADO] Treinamento XGBoost
+2026-06-20 20:32:53,400 - INFO - --- XGBoost Fold 1/5 ---
+2026-06-20 20:32:55,438 - INFO - Fold 1 - RMSE: 61.1509, MAE: 42.6893, R2: 0.9974
+2026-06-20 20:32:55,438 - INFO - --- XGBoost Fold 2/5 ---
+2026-06-20 20:32:57,023 - INFO - Fold 2 - RMSE: 59.7404, MAE: 42.9333, R2: 0.9975
+2026-06-20 20:32:57,023 - INFO - --- XGBoost Fold 3/5 ---
+2026-06-20 20:32:58,597 - INFO - Fold 3 - RMSE: 68.3809, MAE: 48.2076, R2: 0.9969
+2026-06-20 20:32:58,597 - INFO - --- XGBoost Fold 4/5 ---
+2026-06-20 20:33:00,201 - INFO - Fold 4 - RMSE: 68.3022, MAE: 46.4513, R2: 0.9969
+2026-06-20 20:33:00,201 - INFO - --- XGBoost Fold 5/5 ---
+2026-06-20 20:33:01,769 - INFO - Fold 5 - RMSE: 65.3517, MAE: 44.8541, R2: 0.9970
+2026-06-20 20:33:01,821 - INFO - Melhor modelo XGBoost salvo (fold 2).
+2026-06-20 20:33:01,827 - INFO - [CONCLUÍDO] Treinamento XGBoost - Tempo: 8.43s
+2026-06-20 20:33:01,827 - INFO - [INICIADO] Explicabilidade SHAP
+2026-06-20 20:33:04,147 - INFO - Calculando SHAP values para XGBoost...
+2026-06-20 20:33:05,924 - INFO - [CONCLUÍDO] Explicabilidade SHAP - Tempo: 4.10s
+2026-06-20 20:33:05,925 - INFO - [INICIADO] Geração de Visualizações
+2026-06-20 20:33:06,596 - INFO - Visualizações salvas em plots/
+2026-06-20 20:33:06,596 - INFO - [CONCLUÍDO] Geração de Visualizações - Tempo: 0.67s
+2026-06-20 20:33:06,596 - INFO - [INICIADO] Geração de Relatório Final
+2026-06-20 20:33:06,596 - INFO - Gerando relatório final comparativo...
+2026-06-20 20:33:06,598 - INFO - Relatório JSON salvo em week2_final_report.json
+2026-06-20 20:33:06,598 - INFO - [CONCLUÍDO] Geração de Relatório Final - Tempo: 0.00s
+2026-06-20 20:33:06,598 - INFO - ========================================
+2026-06-20 20:33:06,598 - INFO - Execução concluída com sucesso!
+2026-06-20 20:33:06,598 - INFO - Tempo total: 124.07s
+2026-06-20 20:33:06,599 - INFO - CNN-LSTM - RMSE: 1832.9810, R2: -1.2894
+2026-06-20 20:33:06,599 - INFO - XGBoost  - RMSE: 64.5852, R2: 0.9972
+2026-06-20 20:33:06,599 - INFO - ========================================
